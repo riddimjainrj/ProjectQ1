@@ -1,1 +1,1 @@
-Another modification on b3.
+Original b2 file content for stash exercise.
