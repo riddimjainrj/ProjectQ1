@@ -5,3 +5,5 @@ Additional modification on b3.
 Additional modification on b3.
 This is my initial Git file.
 This is my initial Git file - Modified independently after stash.
+This is my initial Git file - Modified for stash exercise.
+
