@@ -1,2 +1,1 @@
-This is the b2 branch file.
-This modification was made on branch b3.
+Another modification on b3.
